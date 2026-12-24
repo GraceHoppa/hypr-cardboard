@@ -57,7 +57,9 @@ Remove it with `./install.sh uninstall`.
 4. Put the phone in the headset.
 
 The split is on only while the game is focused **and** fullscreen. Alt-tab
-away and the normal picture comes back. End the stream and everything resets.
+away and the normal picture comes back. Quit the app in Moonlight, or close
+the Cardboard VR window, and everything resets. Only disconnecting leaves the
+app running, so the split still follows the game.
 
 ### Another game
 
