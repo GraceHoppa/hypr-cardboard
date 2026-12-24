@@ -78,5 +78,5 @@ sunshine_app add
 sunshine_capture
 
 echo "Installed cardboard-sbs to $bin and added the Cardboard app to $apps."
-echo "Restart Sunshine (systemctl --user restart $unit) to see it in Moonlight."
+echo "If Sunshine is running, restart it (systemctl --user try-restart $unit)."
 case ":$PATH:" in *":$bin:"*) ;; *) echo "Add $bin to your PATH to run cardboard-sbs by hand." ;; esac

@@ -30,7 +30,7 @@ FPV sims like Liftoff, but any game works.
 git clone https://github.com/GraceHoppa/hypr-cardboard
 cd hypr-cardboard
 ./install.sh
-systemctl --user restart app-dev.lizardbyte.app.Sunshine
+systemctl --user try-restart app-dev.lizardbyte.app.Sunshine   # only if it is running
 ```
 
 It never asks for root. It does these things:
