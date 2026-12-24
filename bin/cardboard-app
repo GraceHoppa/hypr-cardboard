@@ -1,5 +1,5 @@
 #!/bin/sh
-# The Super+D entry: start Sunshine, show its web UI in a window of its own, and
+# The Cardboard VR launcher entry: start Sunshine, show its web UI in a window of its own, and
 # stop Sunshine when that window closes. Sunshine runs only while the window is open.
 
 unit=app-dev.lizardbyte.app.Sunshine
