@@ -65,7 +65,7 @@ game:
 2. In `~/.config/sunshine/apps.json`, find the Cardboard app's `do` command
    (`setsid -f .../cardboard-sbs auto`) and add the class at the end:
    `... auto <class>`.
-3. Restart Sunshine.
+3. Restart Sunshine. Running `install.sh` again keeps your edit.
 
 ## By hand
 

@@ -29,15 +29,17 @@ import json, sys
 path, action, cmd = sys.argv[1:]
 with open(path) as f:
     cfg = json.load(f)
+old = [a for a in cfg.get("apps", []) if a.get("name") == "Cardboard"]
 apps = [a for a in cfg.get("apps", []) if a.get("name") != "Cardboard"]
 if action == "add":
     # Sunshine aborts at startup on an apps.json without "env".
     cfg.setdefault("env", {"PATH": "$(PATH):$(HOME)/.local/bin"})
-    apps.insert(0, {
+    # An entry already there is kept: it may name another game.
+    apps[:0] = old or [{
         "name": "Cardboard",
         "image-path": "desktop.png",
         "prep-cmd": [{"do": f"setsid -f {cmd} auto", "undo": f"{cmd} stop"}],
-    })
+    }]
 cfg["apps"] = apps
 with open(path, "w") as f:
     json.dump(cfg, f, indent=2)
