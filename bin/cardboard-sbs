@@ -34,8 +34,8 @@ case "${1:-toggle}" in
 on) make_shader && set_shader "$shader" ;;
 off) set_shader "" ;;
 toggle)
-    current="$(hyprctl getoption decoration:screen_shader | awk '/^str:/ {print $2}')"
-    if [ -n "$current" ]; then set_shader ""; else make_shader && set_shader "$shader"; fi
+    # Unset reads back as [[EMPTY]], so look for our own file instead.
+    if hyprctl getoption decoration:screen_shader | grep -qF "$shader"; then set_shader ""; else make_shader && set_shader "$shader"; fi
     ;;
 auto)
     make_shader || exit 1

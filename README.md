@@ -119,6 +119,8 @@ install.sh            copies the above, adds the Sunshine app
 - Both eyes get the same flat picture. It's not real stereo 3D.
 - With several monitors, every monitor is split, and the ratio comes from the
   focused one.
+- A screen shader of your own (night light and the like) is replaced, and
+  turning the split off leaves none. `hyprctl reload` brings yours back.
 - Lua-config Hyprland only.
 
 ## License
