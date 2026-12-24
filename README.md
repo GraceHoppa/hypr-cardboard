@@ -19,8 +19,9 @@ FPV sims like Liftoff, but any game works.
 | Where | What |
 |---|---|
 | PC | Hyprland with the **Lua config** (`hyprctl eval` must work) |
-| PC | [Sunshine](https://github.com/LizardByte/Sunshine), paired with your phone (Arch: AUR `sunshine` or `sunshine-bin`) |
+| PC | [Sunshine](https://github.com/LizardByte/Sunshine) (Arch: AUR `sunshine` or `sunshine-bin`) |
 | PC | `python3` |
+| PC | for the launcher entry: `chromium` and `notify-send` (Arch: `libnotify`) |
 | Phone | [Moonlight](https://moonlight-stream.org/) and a Cardboard-style headset |
 
 ## Install
@@ -50,7 +51,9 @@ Remove it with `./install.sh uninstall`.
 2. Start the game and make it **truly fullscreen**, with the game's own
    fullscreen mode or Hyprland's fullscreen. Maximized doesn't count, because
    the bar would still be in the picture.
-3. In Moonlight, open the **Cardboard** app.
+3. In Moonlight, open the **Cardboard** app. The first time, pair the phone:
+   make a user in the Sunshine web UI, then type the PIN Moonlight shows into
+   its **PIN** page.
 4. Put the phone in the headset.
 
 The split is on only while the game is focused **and** fullscreen. Alt-tab
